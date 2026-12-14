@@ -1,0 +1,4 @@
+machine "Gearbox" {
+  about "A simplified five-speed gearbox showing meshing gears and a rotating input shaft."
+  // Prototype source placeholder. The full machine language compiler is not implemented yet.
+}
